@@ -1,14 +1,8 @@
 {
-  "generated_at": "2026-12-20T13:51:10.503Z",
+  "generated_at": "2026-12-21T17:18:40.133Z",
   "coverage_start": "2016-05-25",
   "coverage_end": "2926-08-07",
   "weekly": [
-    {
-      "week": "Sep 28",
-      "week_start": "2026-09-28",
-      "alerts": 0,
-      "updates": 0
-    },
     {
       "week": "Oct 5",
       "week_start": "2026-10-05",
@@ -72,6 +66,12 @@
     {
       "week": "Dec 14",
       "week_start": "2026-12-14",
+      "alerts": 0,
+      "updates": 0
+    },
+    {
+      "week": "Dec 21",
+      "week_start": "2026-12-21",
       "alerts": 0,
       "updates": 0
     }
